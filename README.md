@@ -16,20 +16,21 @@
 
 1.  程序为软件文件夹下的王从天降.exe文件
 2.  通过填入下载链接和密码进行授权
-3.  程序惠自动下载代码，自动安装cd和vs
+3.  程序会自动下载代码，自动安装cd和vs
 4.  可以参考文档目录下的详细分析
 
 #### 参与贡献
 
 
- 1.  感谢[北京小米](https://baidu.com)科技有限公司提供文档完善工作
- 2.  感谢[深圳腾讯](#)有限公司提供云服务
- 3.  感谢[新东方教育](#)科技集团提供题目分析
- 4.  感谢[LSY](#)提供第二工作空间
+ 1.  感谢[北京小米](https://www.mi.com/about/founder)科技有限公司提供文档完善工作
+ 2.  感谢[深圳腾讯](https://www.tencent.com/zh-cn/about.html#about-con-5)有限公司提供云服务
+ 3.  感谢[新东方教育](https://lingxi.xdf.cn/1216ed30)科技集团提供题目分析
+ 4.  感谢[LSY](https://www.douyin.com/user/MS4wLjABAAAAMHY7CPeO153QgwTbNvHTgvaW_zuuqhtH_vV69M-jSDmsdR2pFGN4OfFFXxDF5nQn?from_tab_name=main)提供第二工作空间
+ 
 #### 联系方式
 
-- 作者CSDN：https://blog.csdn.net/hjz0810
-- 作者抖音：65178267913
+- 作者CSDN：[HJZ0810](https://blog.csdn.net/hjz0810)
+- 作者抖音：[65178267913](https://www.douyin.com/user/MS4wLjABAAAA9-iTjGt-PFiA73cvYQ0ak535TBrtgxke3iM6usm9ssRtuaIUcyP7eC4OXgVmwJe9?from_tab_name=main)
 - 北京小米：https://www.mi.com/about/founder
 - 腾讯：https://www.tencent.com/zh-cn/about.html#about-con-5
 - 新东方：https://lingxi.xdf.cn/1216ed30
